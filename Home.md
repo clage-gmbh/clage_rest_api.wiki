@@ -15,7 +15,7 @@ This API sometimes is called "Homeserver API" but you do not need a dedicated HS
 
 Unfortunately, the documentation is currently only available as a **[PDF in German](doc/CLAGE_HomeServer_API_v1.3.4.pdf)**. We will change that.
 
-As an english reference you can have a look at the [third party examples](#third-party) already implemented.
+As an english reference you can have a look at the [third party examples](#third-party) already implemented and in the [Usage](#usage).
 
 ## APPs
 
@@ -23,6 +23,9 @@ REST API was originally developed for the smartphone APP **CLAGE Smart Control**
 
 * [Google Play](https://play.google.com/store/apps/details?id=de.clage.smartcontrol)
 * [Apple App Store](https://apps.apple.com/de/app/clage-smart-control/id1212749880)
+
+## Usage
+Exampes how to use the REST API can be found on the Wiki page [[Usage]].
 
 ## Third Party
 
