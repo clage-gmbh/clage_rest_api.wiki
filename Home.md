@@ -101,8 +101,15 @@ For convenience reasons, an HTML version is also available:
 * [CLAGE_REST_API_v1.4.html](https://github.com/clage-gmbh/clage_rest_api/blob/main/doc/CLAGE_REST_API_v1.4.html)
 * First download the HTML file. Then you can open the document in your browser locally.
 
-This document was created using [redocly](https://github.com/Redocly/redocly-cli):
+The HTML document was created using [redocly](https://github.com/Redocly/redocly-cli):
 
     redocly build-docs CLAGE_REST_API_v1.4.yaml --disableGoogleFont -o CLAGE_REST_API_v1.4.html
 
 _Please note, that it will need to load some data from `cdn.redoc.ly` to function properly._
+
+## Try it out using Swagger Editor
+
+You can directly load this specification into the online [Swagger Editor](https://swagger.io/tools/swagger-editor/) and try out some requests to an existing server implementing the CLAGE REST API:
+
+* [Swagger Editor with CLAGE REST API](https://editor.swagger.io/?url=https://raw.githubusercontent.com/clage-gmbh/clage_rest_api/main/doc/CLAGE_REST_API_v1.4.yaml)
+* Simply adapt the URL of _Default_ in the `servers` section to your needs.
