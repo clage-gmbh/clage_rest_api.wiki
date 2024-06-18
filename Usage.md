@@ -47,6 +47,12 @@ Set the maximum allowed temperature to 41 °C:
   curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "scaldProtection=410"
 ```
 
+Disable temperature limit:
+
+```bash
+  curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "scaldProtection=0"
+```
+
 ## Set system time
 
 Set the system date and time to `2024/06/18 12:00:00 UTC`:
