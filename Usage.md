@@ -6,7 +6,7 @@ For the following examples to work, these environment variables must first be se
 
 ```bash
   # IP or Hostname
-  IP="192.168.10.96"
+  IP="192.168.1.123"
 
   # busId or DeviceId 
   # NOTE: often "1", but using the unique device identifier (e.g. "20491001A5") is recommended
