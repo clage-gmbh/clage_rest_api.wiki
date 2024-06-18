@@ -41,7 +41,7 @@ Set the maximum water flow rate of the selected device to 7.5 l/min:
 
 ## Set temperature limit
 
-Set the maximum allowed temperature to 41 °C::
+Set the maximum allowed temperature to 41 °C:
 
 ```bash
   curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "scaldProtection=410"
