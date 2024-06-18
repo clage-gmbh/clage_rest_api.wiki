@@ -33,10 +33,22 @@ Set the desired outlet temperature of the selected device to 32 °C:
 
 ## Change flow rate limit
 
-Set the maximum water flow rate of the selected device to 7.5 l/min:
+Reduce the maximum water flow rate of the selected device to 4.5 l/min:
 
 ```bash
-  curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "flowMax=75"
+  curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "flowMax=45"
+```
+
+Set the valve control to automatic mode:
+
+```bash
+  curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "flowMax=254"
+```
+
+Disable the valve control and open the valve completely:
+
+```bash
+  curl -k -H "${AUTH}" -X PUT "https://${IP}/devices/setup/${ID}" -d "flowMax=255"
 ```
 
 ## Set temperature limit
