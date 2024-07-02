@@ -93,7 +93,7 @@ To record further changes, the client repeats the requests cyclically (with an u
 
 A detailed specification of all resources and data objects is available as an OpenAPI v3.0 document:
 
-* [CLAGE_REST_API_v1.4.yaml](https://github.com/clage-gmbh/clage_rest_api/blob/main/doc/CLAGE_REST_API_v1.4.yaml)
+* [CLAGE_REST_API_v1.4.yaml](https://github.com/clage-gmbh/clage_rest_api/blob/main/openapi/CLAGE_REST_API_v1.4.yaml)
 
 For convenience reasons, an HTML version is also available:
 
@@ -109,5 +109,5 @@ _Please note, that it will need to load some data from `cdn.redoc.ly` to functio
 
 You can directly load this specification into the online [Swagger Editor](https://swagger.io/tools/swagger-editor/) and try out some requests to an existing server implementing the CLAGE REST API:
 
-* [Swagger Editor with CLAGE REST API](https://editor.swagger.io/?url=https://raw.githubusercontent.com/clage-gmbh/clage_rest_api/main/doc/CLAGE_REST_API_v1.4.yaml)
+* [Swagger Editor with CLAGE REST API](https://editor.swagger.io/?url=https://raw.githubusercontent.com/clage-gmbh/clage_rest_api/main/openapi/CLAGE_REST_API_v1.4.yaml)
 * Simply adapt the URL of _Default_ in the `servers` section to your needs.
