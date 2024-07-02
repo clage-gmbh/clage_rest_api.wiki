@@ -4,7 +4,7 @@
 
 ## Introduction
 
-A CLAGE Home Server creates the conditions for integrating CLAGE instantaneous water heaters into an IP network. This enables the devices to be controlled and configured and operating data to be queried regardless of location.
+A CLAGE Home Server enables the integration of CLAGE instantaneous water heaters into an IP network. This allows the devices to be controlled and configured, and operating data to be retrieved, regardless of location.
 
 As a separate device, the original Home Server implemented the wireless protocol for direct communication with compatible devices as well as the application interface described below.
 
@@ -14,7 +14,7 @@ Communication with external applications is handled via a REST-based API using H
 
 Unless otherwise stated, responses from the server are generally delivered with the content type `application/json` as a text-based JSON data structure.
 
-## Communicating with the server
+## Communication with the server
 
 ### Network Setup
 
@@ -24,10 +24,9 @@ The Server can be reached under any IPv4 address, default URI:
 
 Simple detection of home servers in the LAN is carried out via __DNS Service Discovery__ (DNS-SD):
 
-- Available servers report with service type `_clage-hs._tcp`, IP address and the port used (default 443). HTTPS is always expected on the port announced via this procedure.
+* Available servers report with service type `_clage-hs._tcp`, IP address and the port used (default 443). HTTPS is always expected on the port announced via this procedure.
 
-- [Further information on DNS-SD](http://www.dns-sd.org)
-
+* [Further information on DNS-SD](http://www.dns-sd.org)
 
 ### Determination of supported services
 
@@ -70,9 +69,9 @@ Access to the services and resources provided is only possible after appropriate
 
 ### Operating phase
 
-- The client requests `deviceList` using _HTTP long polling_ to detect changes of device status.
-- Then, a more detailed device status can be queried via the `deviceStatus` resource (see 4.2). A minimum poll interval of 1 second is permitted here in order to be able to display the power consumption and water flow rate without noticeable delays. __A short poll interval should only be used if the device in question is actually in operation (heating on, water flowing, see also “5.10 flags”) and the values are required for visualization in the application.__
-- The setpoint temperature of a device can be written at any time via the `deviceSetpoint` resource (see 4.3 and 4.4). The `status` object is returned in the response. __Setpoint changes that occur in very quick succession (e.g. generated via sliders) must not be transmitted individually.__ Only after an appropriate timeout (e.g. 2 s) should the request be sent with the last selected setpoint value.
+* The client requests `deviceList` using _HTTP long polling_ to detect changes of device status.
+* Then, a more detailed device status can be queried via the `deviceStatus` resource (see 4.2). A minimum poll interval of 1 second is permitted here in order to be able to display the power consumption and water flow rate without noticeable delays. __A short poll interval should only be used if the device in question is actually in operation (heating on, water flowing, see also “5.10 flags”) and the values are required for visualization in the application.__
+* The setpoint temperature of a device can be written at any time via the `deviceSetpoint` resource (see 4.3 and 4.4). The `status` object is returned in the response. __Setpoint changes that occur in very quick succession (e.g. generated via sliders) must not be transmitted individually.__ Only after an appropriate timeout (e.g. 2 s) should the request be sent with the last selected setpoint value.
 
 ### Avoiding unnecessary requests
 
