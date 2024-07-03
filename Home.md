@@ -95,15 +95,11 @@ A detailed specification of all resources and data objects is available as an Op
 
 * [CLAGE_REST_API_v1.4.yaml](https://github.com/clage-gmbh/clage_rest_api/blob/main/openapi/CLAGE_REST_API_v1.4.yaml)
 
-For convenience reasons, an HTML version is also available:
+For convenience reasons, an HTML version is also available (*created using [redocly](https://github.com/Redocly/redocly-cli)*):
 
-* [CLAGE_REST_API_v1.4.html](https://clage-gmbh.github.io/clage_rest_api/)
-
-The HTML document was created using [redocly](https://github.com/Redocly/redocly-cli):
-
-    redocly build-docs CLAGE_REST_API_v1.4.yaml --disableGoogleFont -o CLAGE_REST_API_v1.4.html
-
-_Please note, that it will need to load some data from `cdn.redoc.ly` to function properly._
+* [CLAGE REST API v1.4](https://clage-gmbh.github.io/clage_rest_api/)
+  
+  _Please note, that it will need to load some data from `cdn.redoc.ly` to function properly._
 
 ## Try it out using Swagger Editor
 
