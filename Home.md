@@ -95,6 +95,10 @@ A detailed specification of all resources and data objects is available as an Op
 
 * [CLAGE_REST_API_v1.4.yaml](https://github.com/clage-gmbh/clage_rest_api/blob/main/openapi/CLAGE_REST_API_v1.4.yaml)
 
+A printable PDF version of the OpenAPI specification and documentation available here is also provided:
+
+* [CLAGE_REST_API_v1.4.pdf](https://github.com/clage-gmbh/clage_rest_api/raw/main/docs/CLAGE_REST_API_v1.4.pdf)
+
 For convenience reasons, an HTML version is also available (*created using [redocly](https://github.com/Redocly/redocly-cli)*):
 
 * [CLAGE REST API v1.4](https://clage-gmbh.github.io/clage_rest_api/)
